@@ -81,7 +81,7 @@ export default function MovieApp() {
             </button>
         </div>
         <div className='filters'>
-             <label htmlFor='sort-by'>Sort By:</label>
+             <label htmlFor='sort-by'>Sort By : </label>
              <select id='sort-by' value={sortBy} onChange={handleSortChange}>
              <option value='popularity.desc'>Popularity Descending</option>
              <option value='popularity.asc'>Popularity Ascending</option>
@@ -90,7 +90,7 @@ export default function MovieApp() {
              <option value='release_date.desc'>Release Date Descending</option>
               <option value='release_date.asc'>Release Date Ascending</option>
               </select>
-              <label htmlFor='genre'>Genre:</label>
+              <label htmlFor='genre'>Genre : </label>
               <select id='genre' value={selectedGenre} onChange={handleGenreChange}>
                 <option value="">All Genres</option>
                 {
